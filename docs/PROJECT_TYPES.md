@@ -9,6 +9,9 @@ The following **Project Types** are supported:
 
 _Note: there are multiple project types / aliases that will produce the same output_
 
+For the cross-ecosystem behavior behind dependency scopes and resolver
+fallbacks, see [Dependency Discovery and Fallbacks](DEPENDENCY_DISCOVERY.md).
+
 ## Supported languages and package formats
 
 | Language/Platform          | Project Types                                                                                                                                                                                                                                                        | Package Formats                                                                                                                                                                                                                                                                                                                                                                                                                           | Supported Evidence                                                                                                                                                                                                                                                                                                                                                      | Supports Transitives |

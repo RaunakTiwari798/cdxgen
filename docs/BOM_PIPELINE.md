@@ -277,6 +277,7 @@ Those features are documented in more depth in [Feature Coverage Map](FEATURE_CO
 
 ## Related pages
 
+- [Dependency Discovery and Fallbacks](DEPENDENCY_DISCOVERY.md)
 - [BOM Pipeline Examples](BOM_PIPELINE_EXAMPLES.md)
 - [Architecture Overview](ARCHITECTURE.md)
 - [Architecture Implementation Examples](ARCHITECTURE_ECOSYSTEM_EXAMPLES.md)
